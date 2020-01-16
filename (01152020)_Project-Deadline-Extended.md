@@ -1,0 +1,12 @@
+It seems a major mistake was made in calculating the deadline for this project. Assumptions were made that the project was the only thing being done but there are many other unaccounted tasks not related to this project which constantly need attention. Therefore, deadlines were set too soon than what construction could handle with. So far, all columns have been built. However, they do need extra support before it's confirmed done. Foundation 2 is still under construction and requires the layers be glued together before it's done. It also needs to be cut into the sections, inner sides taped heavily, and sheet roll of plastic nailed onto it which will enable the robot to move around the airport. The new deadline for all this is Wednesday January 22, 2020. If possible, the surface panels need to be cut into shape but can remain unpainted for now.
+
+School has begun and that means most of my time is focused on that. First week is relatively easy going and that provides an opportunity for the project to be completed. The deadline has been set for next Wednesday. If at least the structural engineering side can be done by Wednesday, that would offer greater chances for the project being completed very early. This part is the most difficult part which must be completed. Software engineering and other projects could be completed in less than two weeks if planning goes correctly. There are more things that need to be done for structural engineering. Items listed below may or may not be done:
+- [x] Foundation 1
+- [ ] Columns
+- [ ] Foundation 2
+- [ ] Surface
+- [ ] Backstage
+- [ ] Siding
+- [ ] Foundation 1 and Siding Painting
+
+The first four are major and are required for the airport to become operational. The last three are for appearance sake and complete the model aesthetically. The robot which is the made reason the airport becomes operational has been almost completed but has a flaw which needs to be resolved. A GitHub issue will be created to reflect this. Electronics also need to be added but what will be used remains undetermined. There may be a mention of the robot or not in this wiki, but to be clear, the robot design overall was completed after when the project went on hiatus in August. Back then, testing and building was done because there was an independent free drive to make the perfect design for the model airport. So, there is no documentation to support how the design was created. If time permits, available recollections of how the design was created may be uploaded for future reference.
