@@ -1,0 +1,1 @@
+Due to the increase of other tasks, this project will be on hold for 2 weeks. Resources will be updated immediately after the break is over with new consultants and new members for the project. These members will help to advise, complete, or review parts of the project. More details will be revealed after the break is over.
