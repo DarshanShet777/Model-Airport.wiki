@@ -1,1 +1,0 @@
-Unfortunately, the project will be behind schedule due to other tasks which are unrelated to this project. These tasks are utmost importance that must be done and so this project is stalled again. The deadline will be pushed to Friday by 11:59 PM. 
