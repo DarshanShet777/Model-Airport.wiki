@@ -1,1 +1,0 @@
-Foundation 1 has been completed. The structure is stable and construction of columns and Foundation 1 can be made. Plans have changed a lot and the airport may appear different than planned. The project has been delayed because of the change in Foundation 1 but also by non-project related work. The deadline will be pushed to next Thursday January 9th, 2020.
