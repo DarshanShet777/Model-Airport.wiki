@@ -66,3 +66,7 @@ Due to increased non-project related tasks, this project will be on hiatus for t
 Production has resumed after a 2 week hiatus. New members will join this project who share the same passion for CS, planes, and/or electronics.
 
 Project will resume first with the Foundation 2 inner lining problem and then the construction of the Surface panels. The "Foundation 2 Uneven Inner Edges" issue will be reopened. More details coming soon.
+
+### (03042020)_Production Halted Once More
+
+Due to stress, the project will be halted until spring break at the end of March. Project will resume on March 19, 2020. 
