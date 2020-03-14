@@ -37,6 +37,7 @@ School has begun and that means most of my time is focused on that. First week i
 [ ] Backstage
 [ ] Siding
 [ ] Foundation 1 and Siding Painting
+
 The first three are major and are required for the airport to become operational. The last four are for appearance and complete the model aesthetically. The robot which is the made reason the airport becomes operational has been almost completed but has a flaw which needs to be resolved. A GitHub issue will be created to reflect this. Electronics also need to be added but what will be used remains undetermined. There may be a mention of the robot or not in this wiki, but to be clear, the robot design overall was completed after when the project went on hiatus in August. Back then, testing and building was done because there was an independent free drive to make the perfect design for the model airport. So, there is no documentation to support how the design was created. If time permits, available recollections of how the design was created may be uploaded for future reference.
 
 ### (01262020)_Foundation 2 Completion and Surface Developments
