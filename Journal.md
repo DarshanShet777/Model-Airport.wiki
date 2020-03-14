@@ -69,4 +69,8 @@ Project will resume first with the Foundation 2 inner lining problem and then th
 
 ### (03042020)_Production Halted Once More
 
-Due to stress, the project will be halted until spring break at the end of March. Project will resume on March 19, 2020. 
+Due to extreme stress from recent life, the project will be halted until spring break at the end of March. Project will resume on March 19, 2020.
+
+### (03132020)_Project Resumed
+
+Project has resumed and will focus on other parts such as the Backstage as that may be easier to work on until the Surface issues have been resolved. More details coming soon.
