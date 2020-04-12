@@ -90,3 +90,14 @@ A lot of things have been done so far yet nothing was recorded in the journal be
     Structural Engineering:
 
 The 
+
+    Mechanical Engineering:
+
+The robot has been finished entirely including the electronics. Testing hasn't been done on it, but the design is solid enough that testing seems unnecessary. Especially how late this project is, testing may be skipped to further develop other parts of the project.
+
+    Electrical Engineering:
+
+The electronic circuits have been designed quickly and testing was done either simulated or live-checked. To be honest, the electronics are not too complex. But since no team member is an electronics engineer, it took some time to develop these circuits. Not only that, the electronics have to work closely with the software on the Raspberry Pi. If the electronics are not working properly, the inputs in the software may screw up decision making logic and cause faulty airport operations.
+
+    Software Engineering:
+
